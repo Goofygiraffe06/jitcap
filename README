@@ -146,3 +146,8 @@ that rely on a fuller environment will stop or behave differently.
 
 A virtualizer that interprets bytecode without writing native code
 pages produces nothing for either rung to capture.
+
+LICENSE
+
+jitcap is distributed under the GNU General Public License, version 3.
+See the file COPYING for the full license text.
